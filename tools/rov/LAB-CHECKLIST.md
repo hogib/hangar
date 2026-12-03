@@ -107,6 +107,7 @@ the Pi to reach the internet.
 | ☐ | 🔑 `tools/rov/lab.sh freeze` | it prints each command, asks once, and ends with `frozen.` If an upgrade was running it waits for it (it says what it waits for, and never interrupts dpkg): let it. Status 3 means the package system still ran after 15 minutes: wait, and run `freeze` again |
 | ☐ | 🔑 `tools/rov/lab.sh deploy --realtime` | `lab: installed v0.1.6 (…)`, then `cap_ipc_lock,cap_sys_nice=ep` on `hangard`. (`--realtime` is for step 2's check; a second password) |
 | ☐ | 🔑 `tools/rov/lab.sh baselines --debs out/baselines/debs` ("Baselines" above) | each program `ok` with its version, `ROS 2 node, case 1` (or the fallback done and the Pi cool again), dpkg ends without an error |
+| ☐ | **Decided 2026-12-03: the ROS 2 node is built on the Pi**, after the debs and BEFORE `freeze` (the prebuilt one loads, but against newer rclcpp and Fast DDS than the Pi's 28.1.16 and 2.14.5): `. /opt/ros/jazzy/setup.sh && sh ~/hangar-baselines/current/ros2-build.sh`, then `--var ros=$HOME/hangar-baselines-ros2/install/ros2_pair/lib/ros2_pair` for the driver. Note the time it takes and `vcgencmd measure_temp` before and after | `ros2-build.sh: …/ros2_pair_node`; the Pi back at its idle temperature before `freeze` |
 | ☐ | The harness is in the baselines' archive (`~/hangar-baselines/current/bench/pairs`, with the preflight beside it): nothing more to copy | — |
 | ☐ | Wait until the Pi is cool, then `tools/rov/lab.sh preflight --measure` | `ok pi frozen: since …`, no `FAIL`. A `warn` for real time is expected before step 2 |
 
@@ -194,7 +195,7 @@ started from, and gone when that shell ends:
 | ☐ | 🔑 `tools/rov/lab.sh thaw` | `lab: thawed`: the apt timers, eeye, hellion and the governor as `freeze` found them. It says whether the package system runs now |
 | ☐ | **Before the power is taken:** a timer that was due while masked starts at once (2026-12-03: `apt-get update` eleven seconds after the thaw). `tools/rov/lab.sh preflight` until `package system: nothing of apt or unattended-upgrade runs`, then on the Pi `sudo poweroff` 🔑 | the Pi is never switched off under dpkg. If it installed anything, the package list of "Baselines" is stale: take it again at the next visit, before `lab.sh baselines --debs` |
 | ☐ | `tools/rov/lab.sh status` | no `FROZEN` line; `eeye: active`, `hellion: active` (if they were); no manager |
-| ☐ | If `deploy --realtime` was used and the lab should not keep it: on the Pi, `sudo setcap -r ~/hangar-root/bin/hangard` 🔑 | `getcap` prints nothing. (It is on hangar's own file, in hangar's own install) |
+| ☐ | **On the last day of the measurement visits only** (decided 2026-12-03: the capability stays on `hangard` between visits): on the Pi, `sudo setcap -r ~/hangar-root/bin/hangard` 🔑 | `getcap` prints nothing. (It is on hangar's own file, in hangar's own install) |
 | ☐ | `pgrep -a hangard` on the laptop shows nothing | — |
 
 ## If the time is short
