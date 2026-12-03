@@ -20,6 +20,8 @@
 #                          restarted, its messages back (no time judged)
 #   make check-pairs       bench/pairs: the driver's smoke plan over hangar's node pair
 #                          and the null system (the harness proved, no number judged)
+#   make check-prov-evidence  bench/prov-evidence's analysis on made-up recordings (part
+#                          of check, with the Python suite); make prov-evidence: its runs
 #   make check-rov         tools/rov's guard: nothing stopped under an armed vehicle;
 #                          its preflight, judged over written facts; and
 #                          freeze and thaw, against a Pi that is a directory
@@ -501,6 +503,22 @@ check-msggen: $(TESTDIR)/test_msggen $(MSGGEN) $(TESTDIR)/hg_schema_hash
 	  diff $(TESTDIR)/msggen-hash-c.txt $(TESTDIR)/msggen-hash-hg.txt; exit 1; fi
 	@HANGAR_BUILDDIR=$(abspath $(BUILDDIR)) HANGARD_TOYS=$(abspath $(TESTDIR)/hangard-modules) \
 	  $(PYTHON) python/tests/run.py --log $(TESTDIR)/python.log
+
+# bench/prov-evidence (its README.md): what the references in a recording give
+# that its times do not. `make check-prov-evidence` runs the analysis' tests
+# alone, on recordings made up by hand (they are in python/tests, so `make
+# check` runs them too; they need numpy). `make prov-evidence` makes the runs:
+# five conditions, five runs each, 90 s a run, about 45 minutes, under managers
+# of its own in /dev/shm; not part of check. PROV_OUT, PROV_ARGS.
+PROV_PYTHON ?= $(HOME)/.cache/hangar-e2e-venv/bin/python
+PROV_OUT ?= bench/prov-evidence/out
+.PHONY: check-prov-evidence prov-evidence
+check-prov-evidence:
+	@if PYTHONPATH=python $(PYTHON) -m unittest python/tests/test_prov_evidence.py > $(BUILDDIR)/prov-evidence.log 2>&1; then \
+	  echo "ok    prov-evidence  $$(grep '^Ran ' $(BUILDDIR)/prov-evidence.log) $$(grep -o 'skipped=[0-9]*' $(BUILDDIR)/prov-evidence.log)"; \
+	else cat $(BUILDDIR)/prov-evidence.log; echo "FAIL  prov-evidence"; exit 1; fi
+prov-evidence: all
+	$(PROV_PYTHON) bench/prov-evidence/run.py --out $(PROV_OUT) $(PROV_ARGS)
 
 
 # lib/sim: the vehicle simulator's physics (lib/sim/README.md; GPL-3.0-or-later).

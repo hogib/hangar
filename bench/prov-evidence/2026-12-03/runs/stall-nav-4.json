@@ -1,0 +1,1832 @@
+{
+ "pairs": {
+  "ctl.depth_hold <- nav.state": {
+   "outputs": 4700,
+   "with_reference": 4700,
+   "reference_not_recorded": 1,
+   "reused": 256,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4699,
+     "differ": 46,
+     "none": 0,
+     "newer": 46,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.010265827178955078,
+       "max": 0.02239537239074707,
+       "step": 0.002943754196166992
+      },
+      "vel_z": {
+       "median": 0.005929082632064819,
+       "max": 0.031528398394584656,
+       "step": 0.002460375428199768
+      },
+      "roll": {
+       "median": 0.010203341109445319,
+       "max": 0.024120731744915247,
+       "step": 0.008229962550103664
+      },
+      "pitch": {
+       "median": 0.01014583045616746,
+       "max": 0.030419127084314823,
+       "step": 0.008190308697521687
+      },
+      "yaw": {
+       "median": 0.008788644277956337,
+       "max": 0.025844690389931202,
+       "step": 0.008157937263604254
+      }
+     }
+    },
+    "nearest_stamp": {
+     "n": 4699,
+     "differ": 2233,
+     "none": 347,
+     "newer": 1886,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.0027413368225097656,
+       "max": 0.03268098831176758,
+       "step": 0.002943754196166992
+      },
+      "vel_z": {
+       "median": 0.0026851152069866657,
+       "max": 0.1493709832429886,
+       "step": 0.002460375428199768
+      },
+      "roll": {
+       "median": 0.00780994666274637,
+       "max": 0.042719610035419464,
+       "step": 0.008229962550103664
+      },
+      "pitch": {
+       "median": 0.008468014653772116,
+       "max": 0.045181917026638985,
+       "step": 0.008190308697521687
+      },
+      "yaw": {
+       "median": 0.008091917741694488,
+       "max": 0.03883529361337423,
+       "step": 0.008157937263604254
+      }
+     }
+    },
+    "asof_publish": {
+     "n": 4699,
+     "differ": 5,
+     "none": 0,
+     "newer": 5,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.013634726405143738,
+       "max": 0.016144156455993652,
+       "step": 0.002943754196166992
+      },
+      "vel_z": {
+       "median": 0.007919847965240479,
+       "max": 0.01483154296875,
+       "step": 0.002460375428199768
+      },
+      "roll": {
+       "median": 0.010323837108444422,
+       "max": 0.024120731744915247,
+       "step": 0.008229962550103664
+      },
+      "pitch": {
+       "median": 0.007665630371775478,
+       "max": 0.02352841687388718,
+       "step": 0.008190308697521687
+      },
+      "yaw": {
+       "median": 0.016976159531623125,
+       "max": 0.020242600236088037,
+       "step": 0.008157937263604254
+      }
+     }
+    },
+    "nearest_publish": {
+     "n": 4699,
+     "differ": 2233,
+     "none": 347,
+     "newer": 1886,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.0027413368225097656,
+       "max": 0.03268098831176758,
+       "step": 0.002943754196166992
+      },
+      "vel_z": {
+       "median": 0.0026851152069866657,
+       "max": 0.1493709832429886,
+       "step": 0.002460375428199768
+      },
+      "roll": {
+       "median": 0.00780994666274637,
+       "max": 0.042719610035419464,
+       "step": 0.008229962550103664
+      },
+      "pitch": {
+       "median": 0.008468014653772116,
+       "max": 0.045181917026638985,
+       "step": 0.008190308697521687
+      },
+      "yaw": {
+       "median": 0.008091917741694488,
+       "max": 0.03883529361337423,
+       "step": 0.008157937263604254
+      }
+     }
+    }
+   }
+  },
+  "ctl.depth_hold.target <- nav.state": {
+   "outputs": 4700,
+   "with_reference": 4700,
+   "reference_not_recorded": 1,
+   "reused": 256,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4699,
+     "differ": 46,
+     "none": 0,
+     "newer": 46,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.010265827178955078,
+       "max": 0.02239537239074707,
+       "step": 0.002943754196166992
+      },
+      "vel_z": {
+       "median": 0.005929082632064819,
+       "max": 0.031528398394584656,
+       "step": 0.002460375428199768
+      },
+      "roll": {
+       "median": 0.010203341109445319,
+       "max": 0.024120731744915247,
+       "step": 0.008229962550103664
+      },
+      "pitch": {
+       "median": 0.01014583045616746,
+       "max": 0.030419127084314823,
+       "step": 0.008190308697521687
+      },
+      "yaw": {
+       "median": 0.008788644277956337,
+       "max": 0.025844690389931202,
+       "step": 0.008157937263604254
+      }
+     }
+    },
+    "nearest_stamp": {
+     "n": 4699,
+     "differ": 2233,
+     "none": 347,
+     "newer": 1886,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.0027413368225097656,
+       "max": 0.03268098831176758,
+       "step": 0.002943754196166992
+      },
+      "vel_z": {
+       "median": 0.0026851152069866657,
+       "max": 0.1493709832429886,
+       "step": 0.002460375428199768
+      },
+      "roll": {
+       "median": 0.00780994666274637,
+       "max": 0.042719610035419464,
+       "step": 0.008229962550103664
+      },
+      "pitch": {
+       "median": 0.008468014653772116,
+       "max": 0.045181917026638985,
+       "step": 0.008190308697521687
+      },
+      "yaw": {
+       "median": 0.008091917741694488,
+       "max": 0.03883529361337423,
+       "step": 0.008157937263604254
+      }
+     }
+    },
+    "asof_publish": {
+     "n": 4699,
+     "differ": 77,
+     "none": 0,
+     "newer": 77,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.00673675537109375,
+       "max": 0.02239537239074707,
+       "step": 0.002943754196166992
+      },
+      "vel_z": {
+       "median": 0.00506835849955678,
+       "max": 0.031528398394584656,
+       "step": 0.002460375428199768
+      },
+      "roll": {
+       "median": 0.008531407453119755,
+       "max": 0.02762452233582735,
+       "step": 0.008229962550103664
+      },
+      "pitch": {
+       "median": 0.009797141305170953,
+       "max": 0.033379850909113884,
+       "step": 0.008190308697521687
+      },
+      "yaw": {
+       "median": 0.007750025310087949,
+       "max": 0.026057457085698843,
+       "step": 0.008157937263604254
+      }
+     }
+    },
+    "nearest_publish": {
+     "n": 4699,
+     "differ": 2234,
+     "none": 345,
+     "newer": 1889,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.002741575241088867,
+       "max": 0.03268098831176758,
+       "step": 0.002943754196166992
+      },
+      "vel_z": {
+       "median": 0.002681419253349304,
+       "max": 0.1493709832429886,
+       "step": 0.002460375428199768
+      },
+      "roll": {
+       "median": 0.007806546753272414,
+       "max": 0.042719610035419464,
+       "step": 0.008229962550103664
+      },
+      "pitch": {
+       "median": 0.008455913048237562,
+       "max": 0.045181917026638985,
+       "step": 0.008190308697521687
+      },
+      "yaw": {
+       "median": 0.008060095831751823,
+       "max": 0.03883529361337423,
+       "step": 0.008157937263604254
+      }
+     }
+    }
+   }
+  },
+  "ctl.wrench <- ctl.depth_hold": {
+   "outputs": 4700,
+   "with_reference": 4698,
+   "reference_not_recorded": 0,
+   "reused": 477,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4698,
+     "differ": 451,
+     "none": 0,
+     "newer": 0,
+     "older": 451,
+     "off_max": 1,
+     "values": {
+      "surge": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "sway": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "heave": {
+       "median": 0.0010944455862045288,
+       "max": 0.3191113844513893,
+       "step": 0.0011050794273614883
+      },
+      "roll": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "pitch": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "yaw": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      }
+     }
+    },
+    "nearest_stamp": {
+     "n": 4698,
+     "differ": 4103,
+     "none": 0,
+     "newer": 4103,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "surge": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "sway": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "heave": {
+       "median": 0.0011042803525924683,
+       "max": 0.3949681641533971,
+       "step": 0.0011050794273614883
+      },
+      "roll": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "pitch": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "yaw": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      }
+     }
+    },
+    "asof_publish": {
+     "n": 4698,
+     "differ": 4,
+     "none": 0,
+     "newer": 4,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "surge": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "sway": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "heave": {
+       "median": 0.0017796605825424194,
+       "max": 0.002659447491168976,
+       "step": 0.0011050794273614883
+      },
+      "roll": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "pitch": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "yaw": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      }
+     }
+    },
+    "nearest_publish": {
+     "n": 4698,
+     "differ": 4103,
+     "none": 0,
+     "newer": 4103,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "surge": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "sway": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "heave": {
+       "median": 0.0011042803525924683,
+       "max": 0.3949681641533971,
+       "step": 0.0011050794273614883
+      },
+      "roll": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "pitch": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "yaw": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      }
+     }
+    }
+   }
+  },
+  "depth_hold.rep <- hangar.vehicle.admin.req": {
+   "outputs": 18,
+   "with_reference": 18,
+   "reference_not_recorded": 0,
+   "reused": 0,
+   "tolerance_ms": 250.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 18,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_stamp": {
+     "n": 18,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "asof_publish": {
+     "n": 18,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_publish": {
+     "n": 18,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    }
+   }
+  },
+  "mux.rep <- hangar.vehicle.admin.req": {
+   "outputs": 1,
+   "with_reference": 1,
+   "reference_not_recorded": 0,
+   "reused": 0,
+   "tolerance_ms": 250.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_stamp": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "asof_publish": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_publish": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    }
+   }
+  },
+  "nav.state <- nav.imu": {
+   "outputs": 4458,
+   "with_reference": 4458,
+   "reference_not_recorded": 1,
+   "reused": 0,
+   "tolerance_ms": 2.5,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4457,
+     "differ": 141,
+     "none": 0,
+     "newer": 141,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "temp_c": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      }
+     }
+    },
+    "nearest_stamp": {
+     "n": 4457,
+     "differ": 2312,
+     "none": 102,
+     "newer": 2210,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "temp_c": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      }
+     }
+    },
+    "asof_publish": {
+     "n": 4457,
+     "differ": 4,
+     "none": 0,
+     "newer": 4,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "temp_c": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      }
+     }
+    },
+    "nearest_publish": {
+     "n": 4457,
+     "differ": 2295,
+     "none": 98,
+     "newer": 2197,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "temp_c": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      }
+     }
+    }
+   }
+  },
+  "nav.state <- nav.depth": {
+   "outputs": 4458,
+   "with_reference": 4458,
+   "reference_not_recorded": 1,
+   "reused": 35,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4457,
+     "differ": 52,
+     "none": 0,
+     "newer": 52,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.005004763603210449,
+       "max": 0.020296812057495117,
+       "step": 0.005360126495361328
+      },
+      "temp_c": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "pressure_mbar": {
+       "median": 0.4908447265625,
+       "max": 1.990478515625,
+       "step": 0.5257568359375
+      }
+     }
+    },
+    "nearest_stamp": {
+     "n": 4457,
+     "differ": 2132,
+     "none": 12,
+     "newer": 2120,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.00539708137512207,
+       "max": 0.04263496398925781,
+       "step": 0.005360126495361328
+      },
+      "temp_c": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "pressure_mbar": {
+       "median": 0.529296875,
+       "max": 4.1810302734375,
+       "step": 0.5257568359375
+      }
+     }
+    },
+    "asof_publish": {
+     "n": 4457,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_publish": {
+     "n": 4457,
+     "differ": 2129,
+     "none": 13,
+     "newer": 2116,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "depth_m": {
+       "median": 0.005399942398071289,
+       "max": 0.04263496398925781,
+       "step": 0.005360126495361328
+      },
+      "temp_c": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "pressure_mbar": {
+       "median": 0.529541015625,
+       "max": 4.1810302734375,
+       "step": 0.5257568359375
+      }
+     }
+    }
+   }
+  },
+  "nav.state <- nav.attitude": {
+   "outputs": 4458,
+   "with_reference": 4458,
+   "reference_not_recorded": 1,
+   "reused": 35,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4457,
+     "differ": 52,
+     "none": 0,
+     "newer": 52,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "roll": {
+       "median": 0.008942356798797846,
+       "max": 0.020446835551410913,
+       "step": 0.008346903137862682
+      },
+      "pitch": {
+       "median": 0.009948656777851284,
+       "max": 0.0288053504191339,
+       "step": 0.008311008801683784
+      },
+      "yaw": {
+       "median": 0.00994209642522037,
+       "max": 0.027170619694516063,
+       "step": 0.008189782500267029
+      }
+     }
+    },
+    "nearest_stamp": {
+     "n": 4457,
+     "differ": 2132,
+     "none": 12,
+     "newer": 2120,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "roll": {
+       "median": 0.008234999782871455,
+       "max": 0.04744347557425499,
+       "step": 0.008346903137862682
+      },
+      "pitch": {
+       "median": 0.00823709339601919,
+       "max": 0.045181917026638985,
+       "step": 0.008311008801683784
+      },
+      "yaw": {
+       "median": 0.008305300259962678,
+       "max": 0.039279630407691,
+       "step": 0.008189782500267029
+      }
+     }
+    },
+    "asof_publish": {
+     "n": 4457,
+     "differ": 1,
+     "none": 0,
+     "newer": 1,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "roll": {
+       "median": 0.006791066378355026,
+       "max": 0.006791066378355026,
+       "step": 0.008346903137862682
+      },
+      "pitch": {
+       "median": 0.0034255681093782187,
+       "max": 0.0034255681093782187,
+       "step": 0.008311008801683784
+      },
+      "yaw": {
+       "median": 0.006085917353630066,
+       "max": 0.006085917353630066,
+       "step": 0.008189782500267029
+      }
+     }
+    },
+    "nearest_publish": {
+     "n": 4457,
+     "differ": 2129,
+     "none": 13,
+     "newer": 2116,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "roll": {
+       "median": 0.008234999782871455,
+       "max": 0.04744347557425499,
+       "step": 0.008346903137862682
+      },
+      "pitch": {
+       "median": 0.008226862992160022,
+       "max": 0.045181917026638985,
+       "step": 0.008311008801683784
+      },
+      "yaw": {
+       "median": 0.008306280826218426,
+       "max": 0.039279630407691,
+       "step": 0.008189782500267029
+      }
+     }
+    }
+   }
+  },
+  "policy.depth_ff.wrench <- nav.state": {
+   "outputs": 4458,
+   "with_reference": 4458,
+   "reference_not_recorded": 0,
+   "reused": 0,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4458,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_stamp": {
+     "n": 4458,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "asof_publish": {
+     "n": 4458,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_publish": {
+     "n": 4458,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    }
+   }
+  },
+  "policy.depth_ff.wrench <- ctl.depth_hold.target": {
+   "outputs": 4458,
+   "with_reference": 4458,
+   "reference_not_recorded": 0,
+   "reused": 45,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4458,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_stamp": {
+     "n": 4458,
+     "differ": 2615,
+     "none": 102,
+     "newer": 2513,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "target_m": {
+       "median": 0.0,
+       "max": 2.979045022279024,
+       "step": 0.0
+      },
+      "depth_m": {
+       "median": 0.0030167102813720703,
+       "max": 0.06547665596008301,
+       "step": 0.0028078556060791016
+      },
+      "vel_z": {
+       "median": 0.0023717135190963745,
+       "max": 0.07982486486434937,
+       "step": 0.002288375049829483
+      },
+      "accel_z": {
+       "median": 0.014660894870758057,
+       "max": 3.9496816843748093,
+       "step": 0.012770891189575195
+      },
+      "integral": {
+       "median": 0.0003502480685710907,
+       "max": 0.0012162700295448303,
+       "step": 0.0002443939447402954
+      }
+     }
+    },
+    "asof_publish": {
+     "n": 4458,
+     "differ": 52,
+     "none": 0,
+     "newer": 52,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "target_m": {
+       "median": 0.0,
+       "max": 0.0,
+       "step": 0.0
+      },
+      "depth_m": {
+       "median": 0.011022567749023438,
+       "max": 0.04149240255355835,
+       "step": 0.0028078556060791016
+      },
+      "vel_z": {
+       "median": 0.005529582500457764,
+       "max": 0.031204916536808014,
+       "step": 0.002288375049829483
+      },
+      "accel_z": {
+       "median": 0.005300731398165226,
+       "max": 0.11564397811889648,
+       "step": 0.012770891189575195
+      },
+      "integral": {
+       "median": 0.0,
+       "max": 0.0011089397594332695,
+       "step": 0.0002443939447402954
+      }
+     }
+    },
+    "nearest_publish": {
+     "n": 4458,
+     "differ": 2640,
+     "none": 108,
+     "newer": 2532,
+     "older": 0,
+     "off_max": 1,
+     "values": {
+      "target_m": {
+       "median": 0.0,
+       "max": 2.979045022279024,
+       "step": 0.0
+      },
+      "depth_m": {
+       "median": 0.0030230283737182617,
+       "max": 0.06547665596008301,
+       "step": 0.0028078556060791016
+      },
+      "vel_z": {
+       "median": 0.0023761987686157227,
+       "max": 0.07982486486434937,
+       "step": 0.002288375049829483
+      },
+      "accel_z": {
+       "median": 0.014657348394393921,
+       "max": 3.9496816843748093,
+       "step": 0.012770891189575195
+      },
+      "integral": {
+       "median": 0.0003539295867085457,
+       "max": 0.0012162700295448303,
+       "step": 0.0002443939447402954
+      }
+     }
+    }
+   }
+  },
+  "safety.rep <- hangar.vehicle.admin.req": {
+   "outputs": 2,
+   "with_reference": 2,
+   "reference_not_recorded": 1,
+   "reused": 0,
+   "tolerance_ms": 250.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_stamp": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "asof_publish": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_publish": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    }
+   }
+  },
+  "safety.state <- hangar.vehicle.admin.req": {
+   "outputs": 942,
+   "with_reference": 2,
+   "reference_not_recorded": 1,
+   "reused": 1,
+   "tolerance_ms": 250.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_stamp": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "asof_publish": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_publish": {
+     "n": 1,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    }
+   }
+  },
+  "sim.thrust <- thr.cmd": {
+   "outputs": 18799,
+   "with_reference": 18799,
+   "reference_not_recorded": 0,
+   "reused": 14099,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 18799,
+     "differ": 15,
+     "none": 0,
+     "newer": 0,
+     "older": 15,
+     "off_max": 1,
+     "values": {}
+    },
+    "nearest_stamp": {
+     "n": 18799,
+     "differ": 9842,
+     "none": 1036,
+     "newer": 8806,
+     "older": 0,
+     "off_max": 1,
+     "values": {}
+    },
+    "asof_publish": {
+     "n": 18799,
+     "differ": 38,
+     "none": 0,
+     "newer": 38,
+     "older": 0,
+     "off_max": 1,
+     "values": {}
+    },
+    "nearest_publish": {
+     "n": 18799,
+     "differ": 9908,
+     "none": 997,
+     "newer": 8911,
+     "older": 0,
+     "off_max": 1,
+     "values": {}
+    }
+   }
+  },
+  "thr.cmd <- ctl.wrench": {
+   "outputs": 4700,
+   "with_reference": 4526,
+   "reference_not_recorded": 0,
+   "reused": 0,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4526,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_stamp": {
+     "n": 4526,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "asof_publish": {
+     "n": 4526,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_publish": {
+     "n": 4526,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    }
+   }
+  },
+  "thr.out <- ctl.wrench": {
+   "outputs": 4700,
+   "with_reference": 4526,
+   "reference_not_recorded": 0,
+   "reused": 0,
+   "tolerance_ms": 10.0,
+   "by_time": {
+    "asof_stamp": {
+     "n": 4526,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_stamp": {
+     "n": 4526,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "asof_publish": {
+     "n": 4526,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    },
+    "nearest_publish": {
+     "n": 4526,
+     "differ": 0,
+     "none": 0,
+     "newer": 0,
+     "older": 0,
+     "off_max": 0
+    }
+   }
+  }
+ },
+ "stale": {
+  "ctl.depth_hold <- nav.state": {
+   "outputs_with_reference": 4699,
+   "bound_ms": 60.0,
+   "stale": 168,
+   "stale_flagged": 168,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 168,
+   "fresh": 4530,
+   "fresh_flagged": 0,
+   "at_the_bound": 1,
+   "at_the_bound_flagged": 1,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": 0.004057,
+   "stale_age_max_ms": 316.024639
+  },
+  "ctl.depth_hold.target <- nav.state": {
+   "outputs_with_reference": 4699,
+   "bound_ms": 60.0,
+   "stale": 168,
+   "stale_flagged": 168,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 168,
+   "fresh": 4530,
+   "fresh_flagged": 0,
+   "at_the_bound": 1,
+   "at_the_bound_flagged": 1,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": 0.016391,
+   "stale_age_max_ms": 316.031492
+  },
+  "ctl.wrench <- ctl.depth_hold": {
+   "outputs_with_reference": 4698,
+   "bound_ms": 60.0,
+   "stale": 0,
+   "stale_flagged": 0,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 0,
+   "fresh": 4698,
+   "fresh_flagged": 0,
+   "at_the_bound": 0,
+   "at_the_bound_flagged": 0,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": null,
+   "stale_age_max_ms": null
+  },
+  "nav.state <- nav.imu": {
+   "outputs_with_reference": 4457,
+   "bound_ms": 500.0,
+   "stale": 0,
+   "stale_flagged": 0,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 0,
+   "fresh": 4457,
+   "fresh_flagged": 0,
+   "at_the_bound": 0,
+   "at_the_bound_flagged": 0,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": null,
+   "stale_age_max_ms": null
+  },
+  "nav.state <- nav.depth": {
+   "outputs_with_reference": 4457,
+   "bound_ms": 500.0,
+   "stale": 0,
+   "stale_flagged": 0,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 0,
+   "fresh": 4457,
+   "fresh_flagged": 0,
+   "at_the_bound": 0,
+   "at_the_bound_flagged": 0,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": null,
+   "stale_age_max_ms": null
+  },
+  "nav.state <- nav.attitude": {
+   "outputs_with_reference": 4457,
+   "bound_ms": 500.0,
+   "stale": 0,
+   "stale_flagged": 0,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 0,
+   "fresh": 4457,
+   "fresh_flagged": 0,
+   "at_the_bound": 0,
+   "at_the_bound_flagged": 0,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": null,
+   "stale_age_max_ms": null
+  },
+  "policy.depth_ff.wrench <- nav.state": {
+   "outputs_with_reference": 4458,
+   "bound_ms": 60.0,
+   "stale": 0,
+   "stale_flagged": 0,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 0,
+   "fresh": 4458,
+   "fresh_flagged": 0,
+   "at_the_bound": 0,
+   "at_the_bound_flagged": 0,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": null,
+   "stale_age_max_ms": null
+  },
+  "policy.depth_ff.wrench <- ctl.depth_hold.target": {
+   "outputs_with_reference": 4458,
+   "bound_ms": 60.0,
+   "stale": 0,
+   "stale_flagged": 0,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 0,
+   "fresh": 4458,
+   "fresh_flagged": 0,
+   "at_the_bound": 0,
+   "at_the_bound_flagged": 0,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": null,
+   "stale_age_max_ms": null
+  },
+  "sim.thrust <- thr.cmd": {
+   "outputs_with_reference": 18799,
+   "bound_ms": 60.0,
+   "stale": 0,
+   "stale_flagged": 0,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 0,
+   "fresh": 18799,
+   "fresh_flagged": 0,
+   "at_the_bound": 0,
+   "at_the_bound_flagged": 0,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": null,
+   "stale_age_max_ms": null
+  },
+  "thr.cmd <- ctl.wrench": {
+   "outputs_with_reference": 4526,
+   "bound_ms": 60.0,
+   "stale": 0,
+   "stale_flagged": 0,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 0,
+   "fresh": 4526,
+   "fresh_flagged": 0,
+   "at_the_bound": 0,
+   "at_the_bound_flagged": 0,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": null,
+   "stale_age_max_ms": null
+  },
+  "thr.out <- ctl.wrench": {
+   "outputs_with_reference": 4526,
+   "bound_ms": 60.0,
+   "stale": 0,
+   "stale_flagged": 0,
+   "stale_unflagged": 0,
+   "stale_slot_flag": 0,
+   "fresh": 4526,
+   "fresh_flagged": 0,
+   "at_the_bound": 0,
+   "at_the_bound_flagged": 0,
+   "stamp_would_flag": 0,
+   "stale_publish_minus_stamp_max_ms": null,
+   "stale_age_max_ms": null
+  }
+ },
+ "transitive": {
+  "ctl.depth_hold <- nav.state": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 169
+  },
+  "ctl.depth_hold.target <- nav.state": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 169
+  },
+  "ctl.wrench <- ctl.depth_hold": {
+   "reference_flagged_message": 172,
+   "and_carry_the_flag": 172,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "depth_hold.rep <- hangar.vehicle.admin.req": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "mux.rep <- hangar.vehicle.admin.req": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "nav.state <- nav.imu": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "nav.state <- nav.depth": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "nav.state <- nav.attitude": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "policy.depth_ff.wrench <- nav.state": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 4458
+  },
+  "policy.depth_ff.wrench <- ctl.depth_hold.target": {
+   "reference_flagged_message": 26,
+   "and_carry_the_flag": 26,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 4432
+  },
+  "safety.rep <- hangar.vehicle.admin.req": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "safety.state <- hangar.vehicle.admin.req": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "sim.thrust <- thr.cmd": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "thr.cmd <- ctl.wrench": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  },
+  "thr.out <- ctl.wrench": {
+   "reference_flagged_message": 0,
+   "and_carry_the_flag": 0,
+   "and_do_not": 0,
+   "flagged_without_a_flagged_reference": 0
+  }
+ },
+ "topics": {
+  "ctl.depth_hold": {
+   "messages": 4700,
+   "rate_hz": 50.0,
+   "stale_after_ms": 60.0,
+   "slot_flag_stale": 169,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 2.024
+  },
+  "ctl.depth_hold.target": {
+   "messages": 4700,
+   "rate_hz": 50.0,
+   "stale_after_ms": 60.0,
+   "slot_flag_stale": 169,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 8.896
+  },
+  "ctl.wrench": {
+   "messages": 4700,
+   "rate_hz": 50.0,
+   "stale_after_ms": 60.0,
+   "slot_flag_stale": 172,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 26.139
+  },
+  "hangar.clock": {
+   "messages": 94,
+   "rate_hz": 1.0,
+   "stale_after_ms": 0.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 0.0
+  },
+  "hangar.vehicle.modules": {
+   "messages": 846,
+   "rate_hz": 1.0,
+   "stale_after_ms": 3000.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 14.998
+  },
+  "hangar.vehicle.system": {
+   "messages": 94,
+   "rate_hz": 1.0,
+   "stale_after_ms": 3000.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 3.9625
+  },
+  "mux.state": {
+   "messages": 866,
+   "rate_hz": 10.0,
+   "stale_after_ms": 300.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 28.9445
+  },
+  "nav.attitude": {
+   "messages": 4700,
+   "rate_hz": 50.0,
+   "stale_after_ms": 500.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 13.105
+  },
+  "nav.depth": {
+   "messages": 4700,
+   "rate_hz": 50.0,
+   "stale_after_ms": 500.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 13.596
+  },
+  "nav.imu": {
+   "messages": 18799,
+   "rate_hz": 200.0,
+   "stale_after_ms": 500.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 12.243
+  },
+  "nav.state": {
+   "messages": 4458,
+   "rate_hz": 50.0,
+   "stale_after_ms": 60.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 2.494
+  },
+  "policy.depth_ff.wrench": {
+   "messages": 4458,
+   "rate_hz": 50.0,
+   "stale_after_ms": 60.0,
+   "slot_flag_stale": 4458,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 47.689
+  },
+  "power.battery": {
+   "messages": 94,
+   "rate_hz": 1.0,
+   "stale_after_ms": 3000.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 19.306
+  },
+  "safety.state": {
+   "messages": 942,
+   "rate_hz": 10.0,
+   "stale_after_ms": 300.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 0.11
+  },
+  "sim.pose": {
+   "messages": 18799,
+   "rate_hz": 200.0,
+   "stale_after_ms": 15.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 10.079
+  },
+  "sim.thrust": {
+   "messages": 18799,
+   "rate_hz": 200.0,
+   "stale_after_ms": 15.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 10.93
+  },
+  "sim.velocity": {
+   "messages": 18799,
+   "rate_hz": 200.0,
+   "stale_after_ms": 15.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 10.65
+  },
+  "thr.cmd": {
+   "messages": 4700,
+   "rate_hz": 50.0,
+   "stale_after_ms": 60.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 2.846
+  },
+  "thr.out": {
+   "messages": 4700,
+   "rate_hz": 50.0,
+   "stale_after_ms": 60.0,
+   "slot_flag_stale": 0,
+   "recorder_gaps": 0,
+   "publish_minus_stamp_median_us": 3.567
+  }
+ },
+ "rows": {
+  "ticks_with_a_row": 4458,
+  "ticks_without_a_row": 0,
+  "rows_with_a_part_missing": 0,
+  "same_message": 4458,
+  "another_message": 0,
+  "policy_read_newer": 0,
+  "policy_read_older": 0
+ },
+ "built_twice": {
+  "rows": 4700,
+  "rows_by_time": 4700,
+  "same_anchors": true,
+  "missing_by_reference": 1,
+  "missing_by_time": 1,
+  "rows_compared": 4699,
+  "another_nav_state_message": 46
+ },
+ "injected": {
+  "20": {
+   "stalls": 8,
+   "held_ms_max": 20.34,
+   "topics": {
+    "ctl.depth_hold": {
+     "fresh": 24,
+     "fresh_flagged": 0,
+     "fresh_reused": 7,
+     "stale": 0,
+     "flagged": 0,
+     "rests_unflagged": 0,
+     "apart": 0,
+     "rests_age_max_ms": 0.0
+    },
+    "ctl.wrench": {
+     "fresh": 24,
+     "fresh_flagged": 0,
+     "fresh_reused": 2,
+     "stale": 0,
+     "flagged": 0,
+     "rests_unflagged": 0,
+     "apart": 0,
+     "rests_age_max_ms": 0.0
+    },
+    "thr.cmd": {
+     "fresh": 24,
+     "fresh_flagged": 0,
+     "fresh_reused": 0,
+     "stale": 0,
+     "flagged": 0,
+     "rests_unflagged": 0,
+     "apart": 0,
+     "rests_age_max_ms": 0.0
+    }
+   }
+  },
+  "40": {
+   "stalls": 8,
+   "held_ms_max": 40.44,
+   "topics": {
+    "ctl.depth_hold": {
+     "fresh": 32,
+     "fresh_flagged": 0,
+     "fresh_reused": 14,
+     "stale": 0,
+     "flagged": 0,
+     "rests_unflagged": 0,
+     "apart": 0,
+     "rests_age_max_ms": 0.0
+    },
+    "ctl.wrench": {
+     "fresh": 32,
+     "fresh_flagged": 0,
+     "fresh_reused": 4,
+     "stale": 0,
+     "flagged": 0,
+     "rests_unflagged": 0,
+     "apart": 0,
+     "rests_age_max_ms": 0.0
+    },
+    "thr.cmd": {
+     "fresh": 32,
+     "fresh_flagged": 0,
+     "fresh_reused": 0,
+     "stale": 0,
+     "flagged": 0,
+     "rests_unflagged": 0,
+     "apart": 0,
+     "rests_age_max_ms": 0.0
+    }
+   }
+  },
+  "150": {
+   "stalls": 9,
+   "held_ms_max": 150.54,
+   "topics": {
+    "ctl.depth_hold": {
+     "fresh": 36,
+     "fresh_flagged": 0,
+     "fresh_reused": 18,
+     "stale": 50,
+     "flagged": 50,
+     "rests_unflagged": 0,
+     "apart": 0,
+     "rests_age_max_ms": 0.0
+    },
+    "ctl.wrench": {
+     "fresh": 36,
+     "fresh_flagged": 8,
+     "fresh_reused": 5,
+     "stale": 50,
+     "flagged": 44,
+     "rests_unflagged": 6,
+     "apart": 0,
+     "rests_age_max_ms": 76.887027
+    },
+    "thr.cmd": {
+     "fresh": 34,
+     "fresh_flagged": 0,
+     "fresh_reused": 0,
+     "stale": 49,
+     "flagged": 0,
+     "rests_unflagged": 6,
+     "apart": 43,
+     "rests_age_max_ms": 81.290036
+    }
+   }
+  },
+  "80": {
+   "stalls": 9,
+   "held_ms_max": 80.6,
+   "topics": {
+    "ctl.depth_hold": {
+     "fresh": 38,
+     "fresh_flagged": 0,
+     "fresh_reused": 18,
+     "stale": 16,
+     "flagged": 16,
+     "rests_unflagged": 0,
+     "apart": 0,
+     "rests_age_max_ms": 0.0
+    },
+    "ctl.wrench": {
+     "fresh": 38,
+     "fresh_flagged": 9,
+     "fresh_reused": 5,
+     "stale": 16,
+     "flagged": 8,
+     "rests_unflagged": 8,
+     "apart": 0,
+     "rests_age_max_ms": 76.61148
+    },
+    "thr.cmd": {
+     "fresh": 36,
+     "fresh_flagged": 0,
+     "fresh_reused": 0,
+     "stale": 15,
+     "flagged": 0,
+     "rests_unflagged": 8,
+     "apart": 7,
+     "rests_age_max_ms": 80.900246
+    }
+   }
+  },
+  "300": {
+   "stalls": 8,
+   "held_ms_max": 300.56,
+   "topics": {
+    "ctl.depth_hold": {
+     "fresh": 34,
+     "fresh_flagged": 0,
+     "fresh_reused": 16,
+     "stale": 102,
+     "flagged": 102,
+     "rests_unflagged": 0,
+     "apart": 0,
+     "rests_age_max_ms": 0.0
+    },
+    "ctl.wrench": {
+     "fresh": 34,
+     "fresh_flagged": 8,
+     "fresh_reused": 3,
+     "stale": 102,
+     "flagged": 94,
+     "rests_unflagged": 8,
+     "apart": 0,
+     "rests_age_max_ms": 75.425195
+    },
+    "thr.cmd": {
+     "fresh": 33,
+     "fresh_flagged": 0,
+     "fresh_reused": 0,
+     "stale": 102,
+     "flagged": 0,
+     "rests_unflagged": 8,
+     "apart": 94,
+     "rests_age_max_ms": 79.475793
+    }
+   }
+  }
+ },
+ "sessions": 1,
+ "events": [
+  {
+   "name": "start",
+   "condition": "stall-nav",
+   "rep": 4,
+   "seed": 5,
+   "seconds": 90.0,
+   "t": 27525154681117,
+   "load_average": 0.826171875
+  },
+  {
+   "name": "end",
+   "t": 27622614944437,
+   "load_average": 0.51025390625,
+   "status": "system   nominal  (for 1m35s)\nMODULE               STATE         PID FAILS LAST EXIT   SINCE  STATUS\ndepth_hold           ready      200219     0 -           1m35s  driving: target 3.50 m, depth 3.57 m, heave -0.09 (I -0.10)\nmux                  ready      200220     0 -           1m35s  assisted: sources 002000 limits 0\nnav                  ready      200221     0 -           1m35s  depth 3.57 m, vel_z -0.04 m/s, bias +0.020 m/s^2; imu\npairer               ready      200222     0 -           1m35s  depth_ff 4473 rows\npolicy_depth_ff      ready      200223     0 -           1m35s  depth_ff: no model (none loaded), 4466 ticks, neutral output\nrecorder             ready      200224     0 -           1m35s  recording 20261203-210329-mousev 24017304 bytes, 37 topics, 0 gaps\nsafety               ready      200225     0 -           1m35s  armed by admin:hogib\nsim_vehicle          ready      200226     0 -           1m35s  standalone 200 Hz: t 94.3 s, depth 3.58 m, 1.9 A, battery 16.8 V (100 %)\nthrusters            ready      200227     0 -           1m35s  gate open; 4500 ticks open, 0 scaled down\n"
+  }
+ ],
+ "disturbances": 42,
+ "modules_that_failed": [],
+ "condition": "stall-nav",
+ "rep": 4,
+ "seed": 5,
+ "seconds": 90.0
+}

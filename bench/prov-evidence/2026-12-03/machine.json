@@ -1,0 +1,13 @@
+{
+ "cpu": "AMD Ryzen 5 5600H with Radeon Graphics",
+ "cpus": 12,
+ "kernel": "6.18.65-1-lts",
+ "governor": "performance",
+ "python": "3.14.10",
+ "numpy": "2.5.4",
+ "commit": "v0.1.6-19-g1b16151",
+ "conditions": "quiet,load,delay,stall-depth_hold,stall-nav",
+ "reps": 5,
+ "seconds": 90.0,
+ "seed": 1
+}
