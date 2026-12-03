@@ -1289,7 +1289,7 @@ cmd_baselines() {
         elif [ ! -d ros2/install ]; then
             echo "lab:   ROS 2 node, case 3: this archive has no prebuilt node (it was made without docker, or with --no-ros2)"
             fallback
-        elif v=$(. /opt/ros/jazzy/setup.sh && . ros2/install/setup.sh && ros2_pair_node --version 2>&1); then
+        elif v=$(. /opt/ros/jazzy/setup.sh && COLCON_CURRENT_PREFIX=$PWD/ros2/install && . ros2/install/setup.sh && ros2/install/ros2_pair/lib/ros2_pair/ros2_pair_node --version 2>&1); then
             echo "lab:   ROS 2 node, case 1: ok, the prebuilt ros2_pair_node loads against this ROS 2: $(echo "$v" | sed -n "s/.*\"version\": \"\([^\"]*\)\".*/\1/p")"
             echo "lab:         nothing to build here"
         else

@@ -60,6 +60,8 @@ is "the timers stopped, the lab's services stopped" eval '[ "$(unit apt-daily-up
 is "the governor: performance on every CPU" [ "$(gov)" = "performance " ]
 is "the clock set, by the difference" logged '^date -u -s @[0-9]+$'
 is "nothing was signalled: nothing of the package system ran" eval '! logged "^kill"'
+is "the record is stamped with the laptop's time, not this clock's (4000 s behind)" eval 'at=$(date -u -d "$(sed -n "s/^frozen_at //p" "$P/run/hangar-frozen")" +%s) &&
+    d=$((at - $(date -u +%s))) && [ "$d" -gt 3900 ] && [ "$d" -lt 4100 ]'
 fz status
 is "status: frozen, with the record" eval 'grep -q "^frozen since 20" <<< "$out" && grep -q "masked apt-daily.timer" <<< "$out"'
 
@@ -67,8 +69,11 @@ fz freeze
 is "freeze again: the first record is kept (the governors as found, not as set)" eval '[ "$rc" = 0 ] && grep -q "already frozen" <<< "$out" &&
     [ "$(grep -c "^governor .* ondemand$" "$P/run/hangar-frozen")" = 4 ] && [ "$(grep -c "^frozen_at" "$P/run/hangar-frozen")" = 1 ]'
 
+proc 5100 apt-get "apt-get -qq -y update"
 fz thaw
 is "thaw: status 0, the record gone" eval '[ "$rc" = 0 ] && [ ! -e "$P/run/hangar-frozen" ]'
+is "thaw says the package system runs, and not to take the power" eval 'grep -q "the package system runs now: apt-get (pid 5100)" <<< "$out" && grep -q "DO NOT TAKE THE POWER" <<< "$out"'
+rm -rf "$P/proc/5100"
 is "the timer that ran runs again; the one that did not is left as it was" eval '[ "$(unit apt-daily-upgrade.timer)" = active ] && [ "$(unit apt-daily.timer)" = inactive ]'
 is "no mask left" eval '! ls "$P"/units/*.rtmask > /dev/null 2>&1'
 is "the lab's services started again" eval '[ "$(unit eeye)" = active ] && [ "$(unit hellion)" = active ]'

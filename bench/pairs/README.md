@@ -771,7 +771,7 @@ its version there: one that does not run on the Pi is found then, not in round 3
 ```sh
 # on the Pi, frozen (lab.sh freeze), hangar down:
 cd ~/hangar-baselines/current && B=$PWD/bin
-. /opt/ros/jazzy/setup.sh && . ros2/install/setup.sh      # for the ROS 2 entries
+. /opt/ros/jazzy/setup.sh && COLCON_CURRENT_PREFIX=$PWD/ros2/install && . ros2/install/setup.sh   # for the ROS 2 entries (the prefix: the install was built elsewhere)
 V="--var bin=$B --var base=$B --var ros=$PWD/ros2/install/ros2_pair/lib/ros2_pair --var ros_root=/opt/ros/jazzy"
 bench/pairs/driver.py --plan bench/pairs/plans/smoke.json $V --out ~/pairs-smoke
 bench/pairs/driver.py --plan bench/pairs/plans/main.json  $V --out ~/pairs-main-$(date +%F) --reps 2

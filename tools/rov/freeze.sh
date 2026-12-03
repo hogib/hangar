@@ -116,6 +116,19 @@ survey() {
     done
 }
 
+# The time for the record. The record is written before anything is changed, the
+# clock included, so where the laptop gave its time the stamp is taken from that: a Pi
+# without a battery-backed clock wakes days behind (2026-12-03: frozen_at read eight
+# days early).
+stamp_now() {
+    local t; t=$("${date_[@]}" -u +%s)
+    if [ -n "$CLOCK_OURS" ] && [ -n "$CLOCK_THEIRS" ] && [[ $t =~ ^[0-9]+$ ]]; then
+        t=$((CLOCK_OURS + t - CLOCK_THEIRS))
+        "${date_[@]}" -u -d "@$t" '+%Y-%m-%dT%H:%M:%SZ' 2>/dev/null && return 0
+    fi
+    "${date_[@]}" -u '+%Y-%m-%dT%H:%M:%SZ'
+}
+
 clock_skew() { # prints the seconds to add to this clock, if more than 2 either way
     [ -n "$CLOCK_OURS" ] && [ -n "$CLOCK_THEIRS" ] || return 1
     local d=$((CLOCK_OURS - CLOCK_THEIRS))
@@ -167,7 +180,7 @@ cmd_freeze() {
         # half-way is thawed from it.
         local tmp=$STATE.tmp
         {
-            echo "frozen_at $("${date_[@]}" -u '+%Y-%m-%dT%H:%M:%SZ')"
+            echo "frozen_at $(stamp_now)"
             for u in $TIMERS; do echo "timer $u $(is_active "$u" | sed 's/^$/unknown/') $(load_state "$u" | sed 's/^$/unknown/')"; done
             for u in $UNITS; do echo "unit $u $(is_active "$u" | sed 's/^$/unknown/') $(load_state "$u" | sed 's/^$/unknown/')"; done
             for u in $SERVICES; do echo "service $u $(is_active "$u" | sed 's/^$/unknown/')"; done
@@ -277,6 +290,18 @@ cmd_thaw() {
     fi
     rm -f "$STATE"
     say "thawed: the timers, the lab's services and the governor are as they were found; the clock stays as set"
+    # A timer that was due while it was masked runs as soon as it is back (2026-12-03:
+    # apt-get update eleven seconds after the thaw). Power taken from a Pi while dpkg
+    # writes is how its packages break.
+    "${sleep_[@]}" 2
+    local left; left=$(pkg_procs)
+    if [ -n "$left" ]; then
+        warn "the package system runs now: $(echo "$left" | awk '{ printf "%s%s (pid %s)", s, $2, $1; s = ", " }')"
+        warn "  DO NOT TAKE THE POWER until it has ended (lab.sh preflight says; then sudo poweroff)"
+    else
+        say "the package system does not run now; a timer that was due may still start it:"
+        say "  before taking the power, lab.sh preflight (package system: nothing runs), then sudo poweroff"
+    fi
 }
 
 cmd_status() {

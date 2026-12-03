@@ -125,7 +125,7 @@ believed.
 | ☐ | **Real time in force, for the first time anywhere.** `lab.sh down`, then `tools/rov/lab.sh up --serial --bridge --no-battery-check --realtime` | `OK schedule` lines at the end of `up`. On the Pi: `hangar check --strict` exits 0; `hangar status` has no `not in force:` line; `hangar show safety`: its `in force` line says `fifo`, and locked memory above 0 kB |
 | ☐ | The same session: arm, sticks, disarm | as before. A module that does not start under `fifo` is the finding: its log, and `hangard.log` |
 | ☐ | **The one-second limit.** With `--realtime` up and disarmed, on the Pi: `~/hangar-root/share/hangar/rov.sh spin` (a module that never sleeps, under fifo at priority 5, below every module of hangar's) | `spin: ended after about 1.0 s: the limit holds`, status 0; the kernel kills it within about a second; the manager says so and backs off; SSH stays usable the whole time. **If SSH hangs: the Pi's power, and that is the finding** |
-| ☐ | **`encoder.params` across a topside restart, with video.** `lab.sh down`, `lab.sh up --video --bridge --serial --no-battery-check`; `lab.sh camera brightness=140`; on the laptop `BRIDGE=1 tools/rov/rov.sh topside reset`, then `topside up`, then `HANGAR_ROOT=/dev/shm/hangar-topside builddir/hangar echo encoder.params --count 1` | the message comes at once, with the brightness that was set, and nothing was set again (before v0.1.6 the restarted topside saw none until the next change) |
+| ☐ | **`encoder.params` across a topside restart, with video.** `lab.sh down`, `lab.sh up --video --bridge --serial --no-battery-check`; `lab.sh camera brightness=140` (100 is neutral for brightness, contrast, saturation and sharpness; -1 means "leave the camera as it is", so it does not undo a value: set the neutral one); on the laptop `BRIDGE=1 tools/rov/rov.sh topside reset`, then `topside up`, then `HANGAR_ROOT=/dev/shm/hangar-topside builddir/hangar echo encoder.params --count 1` | the message comes at once, with the brightness that was set, and nothing was set again (before v0.1.6 the restarted topside saw none until the next change) |
 | ☐ | **The camera's controls.** On the Pi: `v4l2-ctl -d /dev/video2 --list-ctrls`. Then `lab.sh camera brightness=…`, `auto_exposure=0 exposure_us=8000`, `gain=…` | the list (write it down: does the H.264 node take controls at all?); the picture in QGroundControl changes with each |
 | ☐ | `tools/rov/lab.sh down` | `the session is down` and `THE PI IS FROZEN` (it is: that is right) |
 
@@ -138,15 +138,17 @@ from one `pair.h` with one compiler. For the ROS 2 entries the shell has ROS 2 i
 
 ```sh
 cd ~/hangar-baselines/current && B=$PWD/bin
-. /opt/ros/jazzy/setup.sh && . ros2/install/setup.sh
+. /opt/ros/jazzy/setup.sh && COLCON_CURRENT_PREFIX=$PWD/ros2/install && . ros2/install/setup.sh
 V="--var bin=$B --var base=$B --var ros=$PWD/ros2/install/ros2_pair/lib/ros2_pair --var ros_root=/opt/ros/jazzy"
 ```
 
 | | | Pass |
 |---|---|---|
+| ☐ | 🔑 In that shell, before the driver, for the plan's `realtime` cell: `sudo prlimit --rtprio=99 --pid $$` (gone when the shell ends; every plan has the cell) | `ulimit -r` says 99. Without it the cell reads `not run: real time is not permitted to this user here` (2026-12-03: so the smoke run said; with it the cell ran) |
 | ☐ | The smoke plan first: `bench/pairs/driver.py --plan bench/pairs/plans/smoke.json $V --out ~/pairs-smoke` (a minute a system) | every system has `ok` at the start (one that is `SKIP`ped is named with what is missing); `report.md` has a row for each; nothing failed |
 | ☐ | The plan: `bench/pairs/driver.py --plan bench/pairs/plans/main.json $V --out ~/pairs-main-$(date +%F) --reps N` | `round 0: preflight clean: …`. It stops by itself at a preflight `FAIL` and says which file has the line. `N` is what the day holds: a round of the main plan is 5.2 h (ten systems, ten rounds wanted: `--reps 2` is a night) |
 | ☐ | The two side plans, on days of their own, five rounds each: `plans/shared-memory.json` (2.5 h a round) and `plans/variants.json` (2.3 h a round), `--out ~/pairs-shm-$(date +%F)` and `~/pairs-variants-$(date +%F)` | the same. Each has `null`, `hangar` and `hangar-module` in it, which is what lays the days beside each other |
+| ☐ | To stop early: `Ctrl-c` once in the driver's shell, and wait for `pairs: results: …`. What has finished is kept (2026-12-03: so it was, even with the tmux closed over it). There is no resuming: the next session is a new `--out` folder, never the same one, and the report pools them | `results.json` says `interrupted: what there is was written` |
 | ☐ | While it runs: leave the Pi alone. `tmux attach` to look; `vcgencmd measure_temp` is fine, a build or a copy over the tether is not | no `FLAGGED other-load` lines |
 | ☐ | At the end of the day: the folder home, `scp -r bluerov2@192.168.2.10:pairs-<date> ~/hangar-results/` | `report.md` in it; its section "Runs repeated, flagged, failed or not run" read |
 | ☐ | The next day: `freeze`, another `--out`, more rounds. Then, a plan at a time, `bench/pairs/driver.py --report ~/hangar-results/pairs-main-*` | ten rounds or more a cell in all for the main plan, five for the side plans; the table "Within a session and between sessions" says whether the days agree |
@@ -163,7 +165,7 @@ started from, and gone when that shell ends:
 
 | | | Pass |
 |---|---|---|
-| ☐ | 🔑 On the Pi, in the shell that will run the driver: `sudo prlimit --pid $$ --rtprio=50:50` | `ulimit -r` says 50. **Not tried anywhere yet** |
+| ☐ | 🔑 On the Pi, in the shell that will run the driver: `sudo prlimit --pid $$ --rtprio=50:50` | `ulimit -r` says 50. (Tried 2026-12-03 with `--rtprio=99`: the driver's `realtime` cell ran) |
 | ☐ | `bench/pairs/driver.py --plan bench/pairs/plans/full.json --only null,hangar,hangar-inplace --var bin=$HOME/hangar-root/bin --out ~/pairs-rt-$(date +%F)` | no `NOTE condition realtime: this user may not …` at the start; the `realtime` cell has figures, beside `quiet` and `load2` of the same rounds |
 | ☐ | The whole matrix under `fifo` (every cell, not the one condition) is a plan of its own: a copy of `full.json` with `"realtime"` in every sweep's `condition` | optional; the results say which plan it was |
 
@@ -188,7 +190,9 @@ started from, and gone when that shell ends:
 | | | Pass |
 |---|---|---|
 | ☐ | Disarmed. `tools/rov/lab.sh down` | `the session is down`, `THE PI IS FROZEN`; ArduSub's parameters restored and compared |
-| ☐ | 🔑 `tools/rov/lab.sh thaw` | `lab: thawed`: the apt timers, eeye, hellion and the governor as `freeze` found them |
+| ☐ | Before thaw: the day's results copied to the laptop (`~/pairs-*` on the Pi) | the checksums of `results.json` on both sides agree |
+| ☐ | 🔑 `tools/rov/lab.sh thaw` | `lab: thawed`: the apt timers, eeye, hellion and the governor as `freeze` found them. It says whether the package system runs now |
+| ☐ | **Before the power is taken:** a timer that was due while masked starts at once (2026-12-03: `apt-get update` eleven seconds after the thaw). `tools/rov/lab.sh preflight` until `package system: nothing of apt or unattended-upgrade runs`, then on the Pi `sudo poweroff` 🔑 | the Pi is never switched off under dpkg. If it installed anything, the package list of "Baselines" is stale: take it again at the next visit, before `lab.sh baselines --debs` |
 | ☐ | `tools/rov/lab.sh status` | no `FROZEN` line; `eeye: active`, `hellion: active` (if they were); no manager |
 | ☐ | If `deploy --realtime` was used and the lab should not keep it: on the Pi, `sudo setcap -r ~/hangar-root/bin/hangard` 🔑 | `getcap` prints nothing. (It is on hangar's own file, in hangar's own install) |
 | ☐ | `pgrep -a hangard` on the laptop shows nothing | — |
